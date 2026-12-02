@@ -15,5 +15,7 @@ export const CONFIG = {
     LOGIN: "/auth/login",
     REGISTER: "/auth/register",
     POSITIONS: "/positions",
+    MEMBERSHIP_TYPES: "/membership-types",
+    TRAINERS: "/trainers",
   },
 } as const;
